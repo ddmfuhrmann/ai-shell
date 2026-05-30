@@ -1,0 +1,15 @@
+# binary
+/ai
+
+# build output
+dist/
+
+# env
+.env
+.env.local
+
+# editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
